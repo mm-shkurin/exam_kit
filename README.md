@@ -8,7 +8,7 @@
 
 | Путь | Содержание |
 |---|---|
-| `solution/exam-kit/` | шаблоны модулей А, В, С: README, рецепты, пустые `Report_*.ipynb`, примеры, `requirements.txt`, инструкция окружения |
+| `solution/exam-kit/` | шаблоны модулей А, В, С: README, рецепты, пустые `Report_*.ipynb`, примеры, `requirements.txt`, инструкция окружения, `snippets.md` |
 | `materials/exam/` | исходные файлы экзамена: `data.csv`, `labels.csv`, `data_prep.csv`, PDF заданий, список библиотек |
 | `materials/notes/` | текстовые выжимки PDF заданий и описания данных |
 
@@ -16,7 +16,7 @@
 
 1. Открыть в VS Code папку `solution/exam-kit`.
 2. Пройти `solution/exam-kit/A/SETUP.md`: венв, `requirements.txt`, ядро ноутбука.
-3. Читать `solution/exam-kit/00_CHEATSHEET.md`, затем README нужного модуля.
+3. Читать `solution/exam-kit/00_CHEATSHEET.md`, затем README нужного модуля. Короткие вызовы `Pipeline`, `GridSearchCV` и `joblib`: `solution/exam-kit/snippets.md`.
 
 Исходные CSV лежат в `materials/exam/`. Рецепты ищут их там же, если ноутбук запущен из папки модуля.
 
